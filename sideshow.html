@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .contanier{
+            border: 3px solid black;
+            width: 40%;
+            height: 400px;
+            margin: auto;
+        }
+        .header{
+            display: flex;
+            justify-content: space-between;
+        }
+        .header1{
+            border: 2px solid black;
+            width: 40%;
+            height: 50px;
+            margin-top: 10px;
+            margin-left: 20px;
+        }
+         .header2{
+            border: 2px solid black;
+            width: 40%;
+            height: 50px;
+            margin-top: 10px;
+            margin-right: 20px;
+        }
+        .body{
+            border: 2px solid black;
+            height: 80px;
+            width: 95%;
+            margin-top: 10px;
+            margin-left: 15px;
+           
+        }
+        .body2{
+            display: flex;
+            justify-content: space-between;
+
+        }
+        .body-box{
+            border: 2px solid black;
+            height: 50px;
+            width: 20%;
+            margin-top: 10px;
+            margin-left: 15px;
+        }
+        .body-box2{
+            border: 2px solid black;
+            height: 50px;
+            width: 20%;
+            margin-top: 10px;
+            margin-left: 15px;
+        }
+        .body-box3{
+            border: 2px solid black;
+            height: 50px;
+            width: 20%;
+            margin-top: 10px;
+            margin-right: 15px;
+        }
+        .buttom{
+             border: 2px solid black;
+            height: 50px;
+            width: 95%;
+            margin-top: 10px;
+            margin-left: 12px;
+        }
+        @media(max-width:600px )  {
+            .contanier{
+                background-color: aqua;
+                
+            }
+            .header{
+                width: 100%;
+                flex-direction: column;
+            }
+            .header1, .header2{
+                width: 100%;
+                margin: 0;
+                margin-top: 10px;
+            }
+            .body{
+                width: 100%;
+                height: 50px;
+                margin: 0%;
+                margin-top: 10px;
+            }
+            .body2{
+                width: 100%;
+                flex-direction: column;
+            }
+            .body-box, .body-box2, .body-box3{
+                width: 100%;
+                margin: 0%;
+                margin-top: 10px;
+            }
+
+            .buttom{
+                width: 0%;
+                height: 0px;
+               
+                
+            }
+
+
+          }
+    </style>
+</head>
+<body>
+    <div class="contanier">
+        <div class="header">
+            <div class="header1"></div>
+            <div class="header2"></div>
+        </div>
+        <div class="body"></div>
+        <div class="body2">
+            <div class="body-box"></div>
+            <div class="body-box2"></div>
+            <div class="body-box3"></div>
+        </div>
+        <div class="buttom"></div>
+    </div>
+</body>
+</html>

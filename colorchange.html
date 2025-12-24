@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    :root{
+        --box-color: rgb(176, 236, 35);
+        --b1: rgb(96, 18, 148);
+    }
+    .container{
+        width: 600px;
+        height: 500px;
+        border: 2px solid black;
+        margin: auto;
+    }
+    .box1{
+        width: 95%;
+        height: 100px;
+        background-color: var(--box-color);
+        margin: auto;
+        margin-top: 10px;
+        border: 2px solid black;
+    }
+    .b1{
+        width: 400px;
+        height: 100px;
+        background-color: var(--b1);
+        margin-top: 15px;
+        margin-left: 15px;
+        border: 2px solid black;
+    }
+    .box1{
+        width: 95%;
+        height: 100px;
+        background-color: var(--box-color);
+        margin: auto;
+        margin-top: 15px;
+        border: 2px solid black;
+    }
+    .box1:hover{
+        transform: scale(1.02);
+
+    }
+    .b1:hover{
+        transform: scale(1.02) ;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="box1"></div>
+        <div class="b1"></div>
+        <div class="b1"></div>
+        <div class="box1"></div>
+    </div>
+</body>
+</html>

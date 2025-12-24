@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+
+<style>
+    body{
+      background: rgb(155, 82, 94);
+        font-family: "Times New Roman", serif;
+    }
+
+    .container{
+        width: 700px;
+        margin: 40px auto;
+    }
+
+    h1{
+        text-align: center;
+        font-size: 36px;
+        margin-bottom: 30px;
+    }
+
+    table{
+        width: 100%;
+    }
+
+    td{
+        padding: 8px;
+        vertical-align: middle;
+        font-size: 18px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    textarea,
+    select{
+        width: 95%;
+        padding: 6px;
+        border: 1px solid #999;
+        border-radius: 3px;
+    }
+
+    input.small{
+        width: 70px;
+    }
+
+    input.country{
+        width: 50px;
+        text-align: center;
+    }
+
+    textarea{
+        height: 80px;
+        resize: none;
+    }
+
+    .btn{
+        padding: 6px 14px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Student Registration Form</h1>
+
+<form>
+<table>
+
+<tr>
+<td>Roll no. :</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Student name :</td>
+<td>
+<input type="text" placeholder="First Name" style="width:45%">
+ -
+<input type="text" placeholder="Last Name" style="width:45%">
+</td>
+</tr>
+
+<tr>
+<td>Father's name :</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Date of birth :</td>
+<td>
+<input type="text" class="small" placeholder="Day"> -
+<input type="text" class="small" placeholder="Month"> -
+<input type="text" class="small" placeholder="Year">
+<b>(DD-MM-YYYY)</b>
+</td>
+</tr>
+
+<tr>
+<td>Mobile no. :</td>
+<td>
+<input type="text" class="country" value="+91"> -
+<input type="text" style="width:80%">
+</td>
+</tr>
+
+<tr>
+<td>Email id :</td>
+<td><input type="email"></td>
+</tr>
+
+<tr>
+<td>Password :</td>
+<td><input type="password"></td>
+</tr>
+
+<tr>
+<td>Gender :</td>
+<td>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+</td>
+</tr>
+
+<tr>
+<td>Department :</td>
+<td>
+<input type="checkbox"> CSE
+<input type="checkbox"> IT
+<input type="checkbox"> ECE
+<input type="checkbox"> Civil
+<input type="checkbox"> Mech
+</td>
+</tr>
+
+<tr>
+<td>Course :</td>
+<td>
+<select>
+<option selected disabled>
+---------------- Select Current Course's ----------------
+</option>
+<option>BSc IT</option>
+<option>BCA</option>
+<option>BIM</option>
+<option>CSIT</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Student photo :</td>
+<td><input type="file"></td>
+</tr>
+
+<tr>
+<td>City :</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Address :</td>
+<td><textarea></textarea></td>
+</tr>
+
+<tr>
+<td></td>
+<td><button class="btn">Register</button></td>
+</tr>
+
+</table>
+</form>
+</div>
+
+</body>
+</html>
